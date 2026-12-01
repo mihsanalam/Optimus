@@ -32,17 +32,12 @@ export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-canvas">
       <div className="pointer-events-none absolute inset-0 gradient-orbs" />
-      <div className="pointer-events-none absolute inset-0 grid-lines opacity-40" />
 
       <div className="relative mx-auto max-w-7xl px-4 pb-16 pt-14 sm:px-6 sm:pt-20 lg:px-8 lg:pb-24">
         <div className="grid items-center gap-14 lg:grid-cols-12">
           {/* Copy */}
           <div className="lg:col-span-6">
             <div className="animate-reveal mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-surface/70 px-3 py-1.5 backdrop-blur">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-60" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
-              </span>
               <span className="eyebrow text-[10px]">The AI operating system</span>
             </div>
 
@@ -95,14 +90,9 @@ export default function Hero() {
 
               {/* main window */}
               <div className="relative rotate-[-2deg] rounded-[26px] border border-line bg-surface shadow-[0_40px_80px_-40px_rgba(10,10,10,0.45)] animate-float">
-                <div className="flex items-center justify-between border-b border-line px-5 py-3.5">
-                  <div className="flex items-center gap-2">
-                    <span className="h-2.5 w-2.5 rounded-full bg-pink" />
-                    <span className="h-2.5 w-2.5 rounded-full bg-salmon" />
-                    <span className="h-2.5 w-2.5 rounded-full bg-lime" />
-                  </div>
+                <div className="flex items-center justify-end border-b border-line px-5 py-3.5">
                   <span className="font-mono text-[9px] font-bold uppercase tracking-[0.18em] text-ink-muted">
-                    Morning Brief · 08:00
+                    Morning Brief 08:00
                   </span>
                 </div>
 
@@ -119,18 +109,14 @@ export default function Hero() {
 
                   <div className="space-y-2">
                     {[
-                      { c: "var(--pink)", t: "Sarah needs design feedback", m: "Gmail · due 3 PM" },
-                      { c: "var(--primary)", t: "DB migration failed in #alerts", m: "Slack · high priority" },
-                      { c: "var(--arcblue)", t: "Reply to David about the SaaS build", m: "Telegram · follow-up" },
+                      { t: "Sarah needs design feedback", m: "Gmail, due 3 PM" },
+                      { t: "DB migration failed in #alerts", m: "Slack, high priority" },
+                      { t: "Reply to David about the SaaS build", m: "Telegram, follow-up" },
                     ].map((row) => (
                       <div
                         key={row.t}
                         className="flex items-center gap-3 rounded-xl border border-line bg-canvas px-3 py-2.5"
                       >
-                        <span
-                          className="h-2 w-2 shrink-0 rounded-full"
-                          style={{ background: row.c }}
-                        />
                         <div className="min-w-0 flex-1">
                           <p className="truncate text-[11px] font-bold">{row.t}</p>
                           <p className="text-[9px] text-ink-muted">{row.m}</p>
@@ -159,7 +145,6 @@ export default function Hero() {
                     <Mail className="h-3.5 w-3.5" />
                   </span>
                   <span className="text-[10px] font-bold">Gmail</span>
-                  <span className="h-1.5 w-1.5 rounded-full bg-lime" />
                 </div>
               </div>
 
@@ -169,7 +154,6 @@ export default function Hero() {
                     <MessageSquare className="h-3.5 w-3.5" />
                   </span>
                   <span className="text-[10px] font-bold">Slack</span>
-                  <span className="h-1.5 w-1.5 rounded-full bg-lime" />
                 </div>
               </div>
 
@@ -185,12 +169,10 @@ export default function Hero() {
 
         {/* marquee */}
         <div className="relative mt-16 lg:mt-24">
-          <div className="mb-5 flex items-center justify-center gap-2">
-            <span className="h-px w-8 bg-line" />
+          <div className="mb-5 flex items-center justify-center">
             <span className="eyebrow text-[10px] text-ink-muted">
               Plugs into the tools you already live in
             </span>
-            <span className="h-px w-8 bg-line" />
           </div>
           <div className="relative overflow-hidden [mask-image:linear-gradient(to_right,transparent,#000_12%,#000_88%,transparent)]">
             <div className="marquee gap-3">

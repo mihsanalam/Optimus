@@ -8,7 +8,7 @@ const steps = [
     n: "01",
     icon: <Link2 className="h-5 w-5" />,
     title: "Connect",
-    body: "Authorize your channels with OAuth. Optimus starts indexing in the background — no setup, no scripts.",
+    body: "Authorize your channels with OAuth. Optimus starts indexing in the background, no setup, no scripts.",
     accent: "var(--salmon)",
   },
   {
@@ -22,7 +22,7 @@ const steps = [
     n: "03",
     icon: <Rocket className="h-5 w-5" />,
     title: "Act",
-    body: "Draft replies, schedule blocks, and fire workflows automatically — or approve in one tap.",
+    body: "Draft replies, schedule blocks, and fire workflows automatically, or approve in one tap.",
     accent: "var(--primary)",
   },
 ];

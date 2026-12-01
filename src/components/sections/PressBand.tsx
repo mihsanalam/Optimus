@@ -7,16 +7,13 @@ import { ArrowRight, Quote } from "lucide-react";
 export default function PressBand() {
   return (
     <section className="blue-voltage relative overflow-hidden">
-      <div className="pointer-events-none absolute inset-0 opacity-[0.12] [background-image:radial-gradient(#fffcec_1px,transparent_1px)] [background-size:22px_22px]" />
-      <div className="pointer-events-none absolute -left-24 top-1/2 h-72 w-72 -translate-y-1/2 rounded-full border border-white/20" />
-      <div className="pointer-events-none absolute -right-24 top-1/2 h-96 w-96 -translate-y-1/2 rounded-full border border-white/20" />
 
       <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-8">
             <Quote className="mb-6 h-8 w-8 text-white/50" />
             <blockquote className="display-xl" style={{ color: "#fffcec" }}>
-              “One inbox for every app you already use —{" "}
+              “One inbox for every app you already use,{" "}
               <span className="serif-accent text-lime">and one brain</span> that
               knows what matters next.”
             </blockquote>

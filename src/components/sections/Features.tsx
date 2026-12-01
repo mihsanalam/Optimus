@@ -160,7 +160,6 @@ export default function Features() {
 
                 {f.tone === "lime" && (
                   <div className="mt-6 flex items-center gap-2 rounded-xl bg-canvas/70 px-3 py-2.5">
-                    <span className="h-1.5 w-1.5 rounded-full bg-pink" />
                     <span className="text-[10px] font-bold">
                       “Feedback due Friday 3 PM”
                     </span>
@@ -169,14 +168,13 @@ export default function Features() {
 
                 {f.tone === "ink" && (
                   <div className="mt-6 space-y-2">
-                    {["08:00 · Brief ready", "09:30 · Standup", "15:00 · Client review"].map(
+                    {["08:00 Brief ready", "09:30 Standup", "15:00 Client review"].map(
                       (row) => (
                         <div
                           key={row}
                           className="flex items-center justify-between rounded-lg border border-white/10 bg-white/5 px-3 py-2 font-mono text-[9px] text-white/70"
                         >
                           <span>{row}</span>
-                          <span className="h-1.5 w-1.5 rounded-full bg-lime" />
                         </div>
                       )
                     )}

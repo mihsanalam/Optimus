@@ -309,7 +309,6 @@ export default function InteractiveDemo() {
               </div>
 
               <div className="relative min-h-[360px] overflow-hidden rounded-2xl border border-line bg-canvas p-5">
-                <div className="pointer-events-none absolute inset-0 dot-grid opacity-40" />
                 {isProcessing && (
                   <div className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-3 bg-canvas/85 backdrop-blur-sm">
                     <RefreshCw className="h-8 w-8 animate-spin text-primary" />

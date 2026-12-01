@@ -79,7 +79,6 @@ export default function AppIntegrations() {
           </div>
           <div className="flex items-center gap-3">
             <span className="chip chip-surface">
-              <span className="h-1.5 w-1.5 rounded-full bg-lime" />
               6 integrations live
             </span>
             <span className="chip chip-surface">More shipping weekly</span>
@@ -92,10 +91,6 @@ export default function AppIntegrations() {
               key={app.id}
               className="group relative overflow-hidden rounded-2xl border border-line bg-surface p-6 transition-all duration-300 hover:-translate-y-1 hover:border-ink"
             >
-              <span
-                className="absolute left-0 top-0 h-1 w-full opacity-70"
-                style={{ background: app.accent }}
-              />
               <div className="mb-6 flex items-center justify-between">
                 <span
                   className="flex h-12 w-12 items-center justify-center rounded-xl border border-line"
