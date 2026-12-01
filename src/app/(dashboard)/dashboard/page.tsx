@@ -84,7 +84,6 @@ export default function DashboardPage() {
           <div className="max-w-2xl">
             <div className="mb-4 flex flex-wrap items-center gap-3">
               <span className="chip chip-canvas">
-                <span className="h-1.5 w-1.5 rounded-full bg-primary animate-blink" />
                 {today || "Today"}
               </span>
               <span className="eyebrow text-ink-muted">Operator Console</span>
@@ -130,10 +129,6 @@ export default function DashboardPage() {
             onClick={() => router.push(stat.href)}
             className="group relative overflow-hidden rounded-2xl border border-line bg-surface p-5 text-left transition-all hover:-translate-y-1 hover:border-ink"
           >
-            <span
-              className="absolute left-0 top-0 h-full w-1 opacity-80"
-              style={{ background: stat.color }}
-            />
             <div className="flex items-start justify-between">
               <div>
                 <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-ink-muted">
@@ -211,7 +206,6 @@ export default function DashboardPage() {
                   className="flex items-center justify-between gap-3 rounded-xl border border-transparent p-2 -mx-2 transition-colors hover:border-line hover:bg-canvas"
                 >
                   <div className="flex min-w-0 items-start gap-3">
-                    <div className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary" />
                     <div className="min-w-0">
                       <h4 className="truncate text-xs font-bold">
                         {getAppLabel(item.app)}:{" "}
@@ -360,14 +354,16 @@ export default function DashboardPage() {
                       </div>
                       <div className="flex shrink-0 flex-col items-end gap-1">
                         <div className="flex items-center gap-1.5">
-                          <div
-                            className={`h-1.5 w-1.5 rounded-full ${
+                          <span
+                            className={`font-mono text-[8px] font-bold ${
                               item.priority === "High" ||
                               item.priority === "Critical"
-                                ? "bg-pink"
-                                : "bg-primary"
+                                ? "text-pink"
+                                : "text-primary"
                             }`}
-                          />
+                          >
+                            {item.priority}
+                          </span>
                           <span className="whitespace-nowrap font-mono text-[8px] text-ink-muted">
                             {item.time}
                           </span>

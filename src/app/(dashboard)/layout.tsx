@@ -328,7 +328,6 @@ function DashboardLayoutContent({ children }: { children: React.ReactNode }) {
                 {activeTab?.replace("-", " ") || "Dashboard"}
               </h2>
               <span className="hidden sm:flex items-center gap-1.5 text-[10px] font-mono font-bold uppercase tracking-[0.16em] text-ink-muted">
-                <span className="w-1.5 h-1.5 rounded-full bg-lime animate-blink" />
                 Live
               </span>
             </div>
@@ -368,7 +367,6 @@ function DashboardLayoutContent({ children }: { children: React.ReactNode }) {
             {!user && (
               <div className="p-4 rounded-2xl bg-canvas-2 border border-line flex flex-col sm:flex-row items-center justify-between gap-4">
                 <div className="flex items-center gap-3">
-                  <span className="w-2 h-2 rounded-full bg-primary shrink-0" />
                   <p className="text-xs text-ink-muted">
                     You are viewing in{" "}
                     <span className="font-semibold text-ink">Preview Mode</span>. Sign
