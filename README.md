@@ -1,6 +1,6 @@
-# Optimus 🚀 — Personal AI Workflow Assistant
+# Ika 🚀 — Personal AI Workflow Assistant
 
-Optimus is your advanced personal AI assistant designed to unify your digital life, automate background workflows, and amplify daily productivity. It acts as a central hub connecting your email client, calendar, chat apps, and digital workspace, delivering context-aware daily briefings, real-time alerts, and intelligent text automation.
+Ika is your advanced personal AI assistant designed to unify your digital life, automate background workflows, and amplify daily productivity. It acts as a central hub connecting your email client, calendar, chat apps, and digital workspace, delivering context-aware daily briefings, real-time alerts, and intelligent text automation.
 
 ---
 
@@ -69,13 +69,13 @@ This approach leverages state-of-the-art AI for development and execution, while
 ### ✍️ 11. Voice Studio & Content Generation Hub
 * **Writing Style Learner:** Paste 2-3 of your past emails or posts, and the AI will analyze your tone, vocabulary, and quirks to generate a strict, personalized "Style Profile".
 * **Context-Aware Quick Write:** Generate Emails, Social Posts, or Action Ideas with a single click. When "Write in my voice" is enabled, it automatically overrides generic tones and drafts content using your exact saved Style Profile.
-* **Unified Chat Integration:** Your custom voice profile is seamlessly injected into the Optimus Chat Assistant, ensuring any content drafted during conversation matches your authentic writing style.
+* **Unified Chat Integration:** Your custom voice profile is seamlessly injected into the Ika Chat Assistant, ensuring any content drafted during conversation matches your authentic writing style.
 
 ---
 
 ## 🗄️ Database Architecture (InsForge BaaS)
 
-Optimus uses a PostgreSQL database schema managed via **InsForge**. The tables are structured to support multi-tenancy and data isolation via robust Row Level Security (RLS):
+Ika uses a PostgreSQL database schema managed via **InsForge**. The tables are structured to support multi-tenancy and data isolation via robust Row Level Security (RLS):
 
 1. `users` — Secure profiles and InsForge authentication states.
 2. `app_connections` — Encrypted OAuth tokens for Gmail, Slack, and WhatsApp.
