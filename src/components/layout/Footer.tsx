@@ -13,10 +13,10 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <img
                 src="/logo.png"
-                alt="Optimus Logo"
+                alt="Ika Logo"
                 className="h-9 w-9 rounded-xl object-cover border border-line"
               />
-              <span className="text-lg font-bold tracking-tight">Optimus</span>
+              <span className="text-lg font-bold tracking-tight">Ika</span>
             </div>
             <p className="body-lg max-w-sm">
               Your personal AI assistant orchestrating background syncs, smart
@@ -103,12 +103,12 @@ export default function Footer() {
             className="text-gradient leading-[0.8] font-extrabold tracking-[-0.06em] text-center"
             style={{ fontSize: "clamp(4rem, 18vw, 17rem)" }}
           >
-            OPTIMUS
+            IKA
           </p>
         </div>
 
         <div className="flex flex-col items-center justify-between gap-4 border-t border-line py-7 text-[11px] text-ink-muted sm:flex-row">
-          <p>© {new Date().getFullYear()} Optimus. Built for focus.</p>
+          <p>© {new Date().getFullYear()} Ika. Built for focus.</p>
           <div className="flex gap-6">
             <a href="#" className="transition-colors hover:text-ink">
               Privacy
