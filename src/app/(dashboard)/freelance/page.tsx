@@ -1056,7 +1056,7 @@ export default function FreelanceCRMPage() {
     const encodedUri = encodeURI(csvContent);
     const link = document.createElement("a");
     link.setAttribute("href", encodedUri);
-    link.setAttribute("download", `Optimus_Freelance_Outreach_${new Date().toISOString().split('T')[0]}.csv`);
+    link.setAttribute("download", `Ika_Freelance_Outreach_${new Date().toISOString().split('T')[0]}.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -1072,7 +1072,7 @@ export default function FreelanceCRMPage() {
 
     const invoiceText = `Hello ${clientName},
 
-This is invoice ${showSendInvoiceModal.invoice_number} from Optimus.
+This is invoice ${showSendInvoiceModal.invoice_number} from Ika.
 Total Amount Due: ৳${showSendInvoiceModal.amount.toFixed(2)}
 Due Date: ${showSendInvoiceModal.due_date}
 
@@ -1093,7 +1093,7 @@ Thank you for your business!`;
           platform: sendInvoiceForm.platform,
           recipient: sendInvoiceForm.recipient,
           message: sendInvoiceForm.platform === "gmail"
-            ? `Subject: Invoice ${showSendInvoiceModal.invoice_number} | Optimus Work\n\n${invoiceText}`
+            ? `Subject: Invoice ${showSendInvoiceModal.invoice_number} | Ika Work\n\n${invoiceText}`
             : invoiceText,
           userId: user?.id || null,
           gmailAccessToken: typeof window !== "undefined" ? localStorage.getItem("gmail_access_token") : null,
@@ -1999,7 +1999,7 @@ Thank you for your business!`;
                   <h4 className="text-xs font-bold text-zinc-900 dark:text-white uppercase tracking-wider">AI Client Hunter (Voice or Text)</h4>
                 </div>
                 <p className="text-[11px] text-zinc-550 dark:text-zinc-450 mb-3 font-medium">
-                  Speak or paste contact information for one or multiple leads (e.g. name, email, website, LinkedIn URL, phone, and notes). Optimus AI will automatically parse and organize them.
+                  Speak or paste contact information for one or multiple leads (e.g. name, email, website, LinkedIn URL, phone, and notes). Ika AI will automatically parse and organize them.
                 </p>
                 <div className="flex flex-col gap-3">
                   <textarea
@@ -2938,9 +2938,9 @@ Thank you for your business!`;
                   <p className="text-xs text-zinc-500 mt-1 font-mono">{showInvoicePreviewModal.invoice_number}</p>
                 </div>
                 <div className="text-right">
-                  <h4 className="font-extrabold text-sm text-zinc-900">Optimus Workspace</h4>
+                  <h4 className="font-extrabold text-sm text-zinc-900">Ika Workspace</h4>
                   <p className="text-[10px] text-zinc-550">Billing Department</p>
-                  <p className="text-[10px] text-zinc-400">admin@optimus.ai</p>
+                  <p className="text-[10px] text-zinc-400">admin@ika.ai</p>
                 </div>
               </div>
 
