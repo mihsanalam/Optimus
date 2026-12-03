@@ -336,24 +336,6 @@ a {
   color: var(--canvas);
 }
 
-.gradient-orbs {
-  background: radial-gradient(
-      42rem 42rem at 15% 0%,
-      rgba(49, 57, 251, 0.14),
-      transparent 60%
-    ),
-    radial-gradient(
-      36rem 36rem at 85% 20%,
-      rgba(242, 94, 107, 0.12),
-      transparent 60%
-    ),
-    radial-gradient(
-      40rem 40rem at 50% 100%,
-      rgba(211, 224, 129, 0.16),
-      transparent 60%
-    );
-}
-
 .text-gradient {
   background: linear-gradient(
     100deg,

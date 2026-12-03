@@ -77,9 +77,7 @@ export default function DashboardPage() {
     <div className="space-y-6 md:space-y-8">
       {/* Welcome */}
       <div className="relative overflow-hidden rounded-[28px] border border-line bg-surface">
-        <div className="absolute inset-0 gradient-orbs opacity-80 pointer-events-none" />
         <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full border border-line/60 pointer-events-none" />
-        <div className="absolute right-10 top-10 h-24 w-24 rounded-full bg-lime/40 blur-2xl pointer-events-none" />
         <div className="relative flex flex-col gap-6 p-6 sm:p-8 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
             <div className="mb-4 flex flex-wrap items-center gap-3">
