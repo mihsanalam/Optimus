@@ -10,7 +10,6 @@ import {
   Send,
   Briefcase,
   Calendar,
-  CheckCircle2,
   Sparkles,
   Clock,
   Zap,
@@ -31,16 +30,10 @@ const marqueeApps = [
 export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-canvas">
-      <div className="pointer-events-none absolute inset-0 gradient-orbs" />
-
       <div className="relative mx-auto max-w-7xl px-4 pb-16 pt-14 sm:px-6 sm:pt-20 lg:px-8 lg:pb-24">
         <div className="grid items-center gap-14 lg:grid-cols-12">
           {/* Copy */}
           <div className="lg:col-span-6">
-            <div className="animate-reveal mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-surface/70 px-3 py-1.5 backdrop-blur">
-              <span className="eyebrow text-[10px]">The AI operating system</span>
-            </div>
-
             <h1 className="display-hero animate-reveal-delay-1">
               Unify your apps.
               <br />
@@ -64,21 +57,6 @@ export default function Hero() {
                 <Play className="h-4 w-4" />
                 See it in action
               </a>
-            </div>
-
-            <div className="animate-reveal-delay-3 mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-[11px] font-medium text-ink-muted">
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="h-3.5 w-3.5 text-arcblue" />
-                No credit card
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="h-3.5 w-3.5 text-arcblue" />
-                6 channels out of the box
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="h-3.5 w-3.5 text-arcblue" />
-                OAuth encrypted
-              </span>
             </div>
           </div>
 
@@ -167,25 +145,23 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* marquee */}
+        {/* connected apps */}
         <div className="relative mt-16 lg:mt-24">
-          <div className="mb-5 flex items-center justify-center">
+          <div className="mb-6 flex items-center justify-center">
             <span className="eyebrow text-[10px] text-ink-muted">
               Plugs into the tools you already live in
             </span>
           </div>
-          <div className="relative overflow-hidden [mask-image:linear-gradient(to_right,transparent,#000_12%,#000_88%,transparent)]">
-            <div className="marquee gap-3">
-              {[...marqueeApps, ...marqueeApps].map((app, i) => (
-                <div
-                  key={i}
-                  className="flex shrink-0 items-center gap-2 rounded-full border border-line bg-surface px-4 py-2.5"
-                >
-                  <span className="text-ink">{app.icon}</span>
-                  <span className="text-xs font-bold text-ink">{app.name}</span>
-                </div>
-              ))}
-            </div>
+          <div className="mx-auto flex max-w-4xl flex-wrap items-center justify-center gap-2.5">
+            {marqueeApps.map((app) => (
+              <div
+                key={app.name}
+                className="flex items-center gap-2 rounded-full border border-line bg-surface px-4 py-2.5"
+              >
+                <span className="text-ink">{app.icon}</span>
+                <span className="text-xs font-bold text-ink">{app.name}</span>
+              </div>
+            ))}
           </div>
         </div>
       </div>
